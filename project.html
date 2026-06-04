@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Let's Build Together | J+A Tahanan Design and Build</title>
+    <meta
+      name="description"
+      content="Send a project inquiry to J+A Tahanan Design and Build Construction Services."
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=8">
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="index.html#top" aria-label="J+A Tahanan home">
+        <img src="assets/logo.png" alt="J+A Tahanan Design and Build Construction Services logo">
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#process">Process</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="index.html#contact">Contact us</a>
+    </header>
+
+    <main>
+      <section class="project-intake multi-step-intake" aria-labelledby="project-title">
+        <div class="project-intake-copy">
+          <p class="eyebrow">Project inquiry</p>
+          <h1 id="project-title">Let's build together.</h1>
+          <p>
+            Complete this guided form so J+A Tahanan can understand your project,
+            location, scope, timeline, and next steps.
+          </p>
+          <div class="step-status" aria-live="polite">
+            <span id="step-count">Step 1 of 8</span>
+            <div class="step-track" aria-hidden="true">
+              <span id="step-progress"></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="project-form step-form" action="mailto:tahanandesignph@gmail.com" method="post" enctype="multipart/form-data">
+          <section class="form-step is-active" data-step="1" aria-labelledby="step-1-title">
+            <p class="eyebrow">Step 1</p>
+            <h2 id="step-1-title">Contact Information</h2>
+            <div class="form-grid">
+              <label>
+                First Name
+                <input type="text" name="First Name" autocomplete="given-name" required>
+              </label>
+              <label>
+                Last Name
+                <input type="text" name="Last Name" autocomplete="family-name" required>
+              </label>
+              <label>
+                Email Address
+                <input type="email" name="Email Address" autocomplete="email" required>
+              </label>
+              <label>
+                Phone Number
+                <input type="tel" name="Phone Number" autocomplete="tel" required>
+              </label>
+            </div>
+          </section>
+
+          <section class="form-step" data-step="2" aria-labelledby="step-2-title">
+            <p class="eyebrow">Step 2</p>
+            <h2 id="step-2-title">Project Information</h2>
+            <fieldset>
+              <legend>Project Type</legend>
+              <label><input type="radio" name="Project Type" value="Residential Construction"> Residential Construction</label>
+              <label><input type="radio" name="Project Type" value="Commercial Construction"> Commercial Construction</label>
+              <label><input type="radio" name="Project Type" value="Renovation/Remodeling"> Renovation/Remodeling</label>
+              <label><input type="radio" name="Project Type" value="Interior Fit-Out"> Interior Fit-Out</label>
+              <label><input type="radio" name="Project Type" value="Extension/Additions"> Extension/Additions</label>
+              <label><input type="radio" name="Project Type" value="Design & Build"> Design & Build</label>
+              <label><input type="radio" name="Project Type" value="Other"> Other</label>
+            </fieldset>
+            <label class="full-field">
+              Other project type
+              <input type="text" name="Other Project Type" placeholder="Please specify">
+            </label>
+
+            <fieldset>
+              <legend>Property Type</legend>
+              <label><input type="radio" name="Property Type" value="House"> House</label>
+              <label><input type="radio" name="Property Type" value="Apartment/Condominium"> Apartment/Condominium</label>
+              <label><input type="radio" name="Property Type" value="Office"> Office</label>
+              <label><input type="radio" name="Property Type" value="Retail Space"> Retail Space</label>
+              <label><input type="radio" name="Property Type" value="Warehouse"> Warehouse</label>
+              <label><input type="radio" name="Property Type" value="Restaurant"> Restaurant</label>
+              <label><input type="radio" name="Property Type" value="Other"> Other</label>
+            </fieldset>
+            <label class="full-field">
+              Other property type
+              <input type="text" name="Other Property Type" placeholder="Please specify">
+            </label>
+          </section>
+
+          <section class="form-step" data-step="3" aria-labelledby="step-3-title">
+            <p class="eyebrow">Step 3</p>
+            <h2 id="step-3-title">Project Location</h2>
+            <label class="full-field">
+              Project Address
+              <textarea name="Project Address" rows="5" placeholder="Street, barangay, city, province"></textarea>
+            </label>
+            <p class="form-note">This helps determine logistics, permits, and travel requirements.</p>
+          </section>
+
+          <section class="form-step" data-step="4" aria-labelledby="step-4-title">
+            <p class="eyebrow">Step 4</p>
+            <h2 id="step-4-title">Project Scope</h2>
+            <fieldset>
+              <legend>What services do you need?</legend>
+              <label><input type="checkbox" name="Services Needed" value="Architectural Design"> Architectural Design</label>
+              <label><input type="checkbox" name="Services Needed" value="Structural Design"> Structural Design</label>
+              <label><input type="checkbox" name="Services Needed" value="Engineering Plans"> Engineering Plans</label>
+              <label><input type="checkbox" name="Services Needed" value="New Construction"> New Construction</label>
+              <label><input type="checkbox" name="Services Needed" value="Renovation"> Renovation</label>
+              <label><input type="checkbox" name="Services Needed" value="Interior Design"> Interior Design</label>
+              <label><input type="checkbox" name="Services Needed" value="Project Management"> Project Management</label>
+              <label><input type="checkbox" name="Services Needed" value="Permit Processing"> Permit Processing</label>
+              <label><input type="checkbox" name="Services Needed" value="Other"> Other</label>
+            </fieldset>
+            <label class="full-field">
+              Other service needed
+              <input type="text" name="Other Service Needed" placeholder="Please specify">
+            </label>
+          </section>
+
+          <section class="form-step" data-step="5" aria-labelledby="step-5-title">
+            <p class="eyebrow">Step 5</p>
+            <h2 id="step-5-title">Budget and Timeline</h2>
+            <fieldset>
+              <legend>Estimated Budget</legend>
+              <label><input type="radio" name="Estimated Budget" value="Under PHP 500,000"> Under PHP 500,000</label>
+              <label><input type="radio" name="Estimated Budget" value="PHP 500,000 - PHP 1 Million"> PHP 500,000 - PHP 1 Million</label>
+              <label><input type="radio" name="Estimated Budget" value="PHP 1 Million - PHP 5 Million"> PHP 1 Million - PHP 5 Million</label>
+              <label><input type="radio" name="Estimated Budget" value="PHP 5 Million - PHP 10 Million"> PHP 5 Million - PHP 10 Million</label>
+              <label><input type="radio" name="Estimated Budget" value="PHP 10 Million+"> PHP 10 Million+</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Desired Start Date</legend>
+              <label><input type="radio" name="Desired Start Date" value="Immediately"> Immediately</label>
+              <label><input type="radio" name="Desired Start Date" value="Within 1 Month"> Within 1 Month</label>
+              <label><input type="radio" name="Desired Start Date" value="Within 3 Months"> Within 3 Months</label>
+              <label><input type="radio" name="Desired Start Date" value="Within 6 Months"> Within 6 Months</label>
+              <label><input type="radio" name="Desired Start Date" value="Just Exploring"> Just Exploring</label>
+            </fieldset>
+
+            <label class="full-field">
+              Expected Completion Date
+              <input type="date" name="Expected Completion Date">
+            </label>
+          </section>
+
+          <section class="form-step" data-step="6" aria-labelledby="step-6-title">
+            <p class="eyebrow">Step 6</p>
+            <h2 id="step-6-title">Project Details</h2>
+            <label class="full-field">
+              Tell us about your project
+              <textarea name="Project Details" rows="8" placeholder="I am planning to build a two-story residential house with 4 bedrooms on a 200 sqm lot in Cavite. I need design and construction services."></textarea>
+            </label>
+          </section>
+
+          <section class="form-step" data-step="7" aria-labelledby="step-7-title">
+            <p class="eyebrow">Step 7</p>
+            <h2 id="step-7-title">File Upload</h2>
+            <label class="file-upload">
+              Upload site photos, floor plans, architectural drawings, inspiration images, land title, or survey documents
+              <input type="file" name="Project Files" accept=".pdf,.jpg,.jpeg,.png,.dwg" multiple>
+            </label>
+            <p class="form-note">Accepted formats: PDF, JPG, PNG, DWG.</p>
+          </section>
+
+          <section class="form-step" data-step="8" aria-labelledby="step-8-title">
+            <p class="eyebrow">Step 8</p>
+            <h2 id="step-8-title">Final Questions</h2>
+            <fieldset>
+              <legend>How did you hear about us?</legend>
+              <label><input type="radio" name="How Did You Hear About Us" value="Google Search"> Google Search</label>
+              <label><input type="radio" name="How Did You Hear About Us" value="Facebook"> Facebook</label>
+              <label><input type="radio" name="How Did You Hear About Us" value="Referral"> Referral</label>
+              <label><input type="radio" name="How Did You Hear About Us" value="Previous Client"> Previous Client</label>
+              <label><input type="radio" name="How Did You Hear About Us" value="Other"> Other</label>
+            </fieldset>
+            <label class="full-field">
+              Other source
+              <input type="text" name="Other Source" placeholder="Please specify">
+            </label>
+
+            <fieldset>
+              <legend>Do you own the property?</legend>
+              <label><input type="radio" name="Owns Property" value="Yes"> Yes</label>
+              <label><input type="radio" name="Owns Property" value="No"> No</label>
+              <label><input type="radio" name="Owns Property" value="In Process"> In Process</label>
+            </fieldset>
+          </section>
+
+          <div class="form-actions">
+            <button class="button secondary form-back" type="button">Back</button>
+            <button class="button primary form-next" type="button">Next</button>
+            <button class="button primary form-submit" type="submit">Submit inquiry</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <script>
+      const steps = Array.from(document.querySelectorAll(".form-step"));
+      const back = document.querySelector(".form-back");
+      const next = document.querySelector(".form-next");
+      const submit = document.querySelector(".form-submit");
+      const count = document.querySelector("#step-count");
+      const progress = document.querySelector("#step-progress");
+      let currentStep = 0;
+
+      function showStep(index) {
+        currentStep = Math.max(0, Math.min(index, steps.length - 1));
+        steps.forEach((step, stepIndex) => {
+          step.classList.toggle("is-active", stepIndex === currentStep);
+        });
+        back.hidden = currentStep === 0;
+        next.hidden = currentStep === steps.length - 1;
+        submit.style.display = currentStep === steps.length - 1 ? "inline-flex" : "none";
+        count.textContent = `Step ${currentStep + 1} of ${steps.length}`;
+        progress.style.width = `${((currentStep + 1) / steps.length) * 100}%`;
+      }
+
+      next.addEventListener("click", () => showStep(currentStep + 1));
+      back.addEventListener("click", () => showStep(currentStep - 1));
+      showStep(0);
+    </script>
+  </body>
+</html>
